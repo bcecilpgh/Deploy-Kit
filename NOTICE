@@ -1,0 +1,19 @@
+Deploy Kit — a Fresh AV Labs Q-SYS plugin (MIT License)
+
+This project synthesizes and supersedes two MIT-licensed predecessors.
+Both are credited with thanks; neither is a fork parent — Deploy Kit is a
+ground-up rebuild.
+
+1. QSC FastDeploy
+   https://github.com/qsc-bartforpahl/FastDeploy
+   Copyright (c) Bartholomew Forpahl / QSC
+   MIT License.
+   Deploy Kit carries forward its deploy/pair workflow concepts and the
+   peripheral cgi-bin HTTP action contract.
+
+2. QDP-Device-Discovery
+   https://github.com/bcecilpgh/QDP-Device-Discovery
+   Copyright (c) Brandon Cecil
+   MIT License.
+   Deploy Kit carries forward its Q-SYS Discovery Protocol (QDP) multicast
+   packet contract and discovery approach.
